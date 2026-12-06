@@ -43,3 +43,9 @@ Pengembangan fitur laporan keuangan dan optimasi logika inventaris pada proyek i
 |     ![Kasir POS](screenshots/kasirToko.jpg)      |        ![Laporan](screenshots/laporan.jpg)         |
 |    ![Kelola Menu](screenshots/kelolaMenu.jpg)    | ![Pengaturan Toko](screenshots/pengaturanToko.jpg) |
 | ![Dashboard APlikasi](screenshots/dashboard.jpg) |
+
+---
+
+## Butuh Aplikasi Kasir Serupa?
+
+POS Kasirku sudah terbukti dipakai koperasi sekolah dan toko retail. Butuh aplikasi kasir dan inventaris serupa untuk usaha Anda? Konsultasikan lewat WhatsApp: [Hubungi Mohef Tech](https://wa.me/6282336744354).
